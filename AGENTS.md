@@ -6,7 +6,7 @@ This is the GitHub profile repository for the account `essentialols`. It has the
 
 ## Files
 
-- `README.md`: the profile text. A short introduction with a link to ingmarsturm.com, a "Projects" table and a "Community Dev Guides" table, each row linking to another repository under `essentialols`, and a closing link to `community-dev-guides`.
+- `README.md`: the profile text. A short introduction with a link to the owner's personal website, a "Projects" table and a "Community Dev Guides" table, each row linking to another repository under `essentialols`, and a closing link to `community-dev-guides`.
 - `LICENSE`: MIT.
 
 ## How it is rendered
